@@ -1,0 +1,30 @@
+{
+  "name": "dokman",
+  "displayName": "Dokman",
+  "version": "1.0.0",
+  "description": "Deploy, monitor, and troubleshoot your self-hosted Dokploy services from Claude.",
+  "author": {
+    "name": "Nativewit",
+    "email": "support@dokman.dev",
+    "url": "https://www.dokman.dev"
+  },
+  "homepage": "https://www.dokman.dev",
+  "repository": "https://github.com/nativewit/dokman-claude-plugin",
+  "license": "MIT",
+  "keywords": [
+    "dokploy",
+    "deployments",
+    "devops",
+    "logs",
+    "self-hosted",
+    "infrastructure"
+  ],
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://docs.dokman.dev/claude",
+  "supportUrl": "https://docs.dokman.dev/support",
+  "privacyPolicyUrl": "https://dokman.dev/privacy",
+  "termsOfServiceUrl": "https://dokman.dev/terms",
+  "network": {
+    "hosts": ["mcp.dokman.dev"]
+  }
+}
